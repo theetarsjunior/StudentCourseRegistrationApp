@@ -14,3 +14,14 @@
 - `Models.vb` - OOP classes (`Person`, `Student`, `TeachingAssistant`).
 - `StudentRepository.vb` - SQLite data access (`registrations.db`).
 - `OOP_Explanation.md` - written answer for exam part (b).
+- `SCREENSHOTS.md` - checklist for evidence images to include in submission.
+
+## Sample output (expected behavior)
+- When valid student data is entered and **Add Registration** is clicked:
+  - Feedback label shows success message (for example: `Registered Student saved successfully.`).
+  - Student appears in the right-side list on the main form.
+  - Record is saved in SQLite (`registrations.db`) and persists after restart.
+- When duplicate `StudentId` is entered:
+  - Feedback label shows `Student ID already exists.`
+- When **Open Details Form** is clicked:
+  - A second form opens and displays all records in a table (`Student ID`, `Full Name`, `Course`, `Units`, `Role`).
